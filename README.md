@@ -1,56 +1,82 @@
 # AI EDU
 
 Yapay zekâ destekli eğitim ve İngilizce öğrenme platformu.
+# Edu AI 🎓
 
-## Geliştirme
+**Yapay zekâ destekli eğitim ve İngilizce öğrenme platformu.**
 
-```powershell
-npm install
-npm run dev:backend
-npm run dev:frontend
-```
+Edu AI, öğrencilerin İngilizce öğrenme süreçlerini daha verimli, etkileşimli ve kişiselleştirilmiş hâle getirmek amacıyla geliştirilmiş modern bir eğitim platformudur.
 
-Backend için `.env.example` dosyasını `.env` olarak kopyalayın ve güçlü bir
-`JWT_SECRET` değeri tanımlayın.
+## ✨ Özellikler
 
-## İlk yönetici hesabı
+### 👨‍💼 Yönetici Paneli
+- Öğrenci hesapları oluşturma ve yönetme
+- Öğrenci bilgilerini düzenleme
+- Şifre sıfırlama ve hesap yönetimi
+- Öğrenci gelişimini takip etme
+- Eğitim içeriklerini yönetme
+- Soru bankası ve test yönetimi
+- Öğrenci başarı istatistiklerini görüntüleme
 
-İlk yönetici hesabı yalnızca terminal üzerinden oluşturulur. Şifre komut satırına
-yazılmaz; komut çalıştırıldıktan sonra gizli parola istemi gösterilir.
+### 🎓 Öğrenci Paneli
+- Kişisel öğrenci dashboard'u
+- İngilizce seviyesine uygun eğitim içerikleri
+- İnteraktif çoktan seçmeli testler
+- Kelime öğrenme ve tekrar sistemi
+- Gramer çalışmaları
+- Test sonuçlarını görüntüleme
+- Öğrenme ilerlemesini takip etme
+- Yapay zekâ destekli İngilizce öğretmeni
 
-```powershell
-npm run setup-admin --workspace backend -- --full-name="Ad Soyad" --email="admin@example.com" --level=C1
-```
+### 📝 Test ve Sınav Sistemi
+- Seviyeye göre testler
+- Çoktan seçmeli sorular
+- Otomatik puanlama
+- Test sonuçlarının kaydedilmesi
+- Başarı oranı takibi
+- Geçmiş sınav sonuçlarını görüntüleme
 
-Veritabanında zaten bir yönetici varsa kurulum komutu reddedilir. Normal kullanıcı
-kayıtları yönetici yetkisi alamaz.
+### 🔐 Güvenlik ve Hesap Yönetimi
+- Yönetici ve öğrenci rollerine özel erişim
+- Güvenli parola hashleme
+- JWT tabanlı kimlik doğrulama
+- HTTP-only cookie oturumları
+- İlk girişte zorunlu şifre değiştirme
+- Yetkisiz erişimlerin engellenmesi
 
-## Öğrenci hesap yönetimi
+## 🗄️ Veritabanı
 
-Admin panelinden yeni öğrenci hesabı oluşturulabilir. Sistem 12 karakterlik
-kriptografik geçici şifre üretir, bcrypt ile hashler ve şifreyi yalnızca
-oluşturma ekranında tek sefer gösterir. Öğrenci ilk girişte geçici şifresini
-değiştirmelidir.
+Edu AI, SQLite veritabanı kullanır.
 
-Geçici şifre oturumu 15 dakika süreli, HTTP-only password-change cookie
-içerisinde tutulur. Normal oturum yalnızca şifre değiştirildikten sonra
-oluşturulur.
+Kullanıcı hesapları, öğrenci bilgileri, test sonuçları, eğitim içerikleri ve öğrenme ilerlemeleri veritabanında saklanır.
 
-Admin panelinden:
+Veri yapısı migration sistemiyle yönetilir ve mevcut kullanıcı kayıtlarının korunması hedeflenir.
 
-- Öğrenci arama ve aktif/pasif/rol filtreleme
-- Hesap oluşturma ve İngilizce seviyesini belirleme
-- Şifre sıfırlama
-- Hesap düzenleme ve silme
-- Öğrenci/aktif/pasif istatistikleri
-- Şifre/hash içermeyen CSV dışa aktarma
+## 🎨 Tasarım
 
-yapılabilir.
+- Modern ve profesyonel arayüz
+- Yönetici ve öğrencilere özel paneller
+- Koyu tema tasarımı
+- Responsive ve mobil uyumlu yapı
+- Kolay anlaşılır navigasyon
+- Eğitim odaklı kullanıcı deneyimi
 
-## Test ve build
+## 🛠️ Teknolojiler
 
-```powershell
-npm test
-npm run typecheck
-npm run build
-```
+- React
+- TypeScript
+- Node.js
+- Express.js
+- SQLite
+- JWT
+- bcrypt
+- HTML5
+- CSS3
+
+## 🎯 Projenin Amacı
+
+Edu AI'ın amacı, İngilizce öğrenme sürecini tek bir platformda birleştirmek; öğrencilerin gelişimini takip etmek, eğitim içeriklerini yönetmek ve yapay zekâ desteğiyle daha etkili bir öğrenme deneyimi sunmaktır.
+
+---
+
+**Edu AI – Learn Smarter. Improve Faster.**
