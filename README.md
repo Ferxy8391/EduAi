@@ -1,0 +1,2 @@
+# EduAi
+DERS yapay zekalı
